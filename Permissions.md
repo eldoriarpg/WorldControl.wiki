@@ -27,6 +27,11 @@
   * [Consume Listener](#consume-listener)
   * [Fish Listener](#fish-listener)
   * [Shear Listener](#shear-listener)
+* [Commands](#commands)
+  * [About](#about)
+  * [Reload](#reload)
+  * [Verbose](#verbose)
+* [Permission List](#permission-list)
  
 <!--/ToC-->
 
