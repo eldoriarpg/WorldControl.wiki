@@ -221,6 +221,23 @@ Checks if a player can shear an entity.
 Permission:\
 `worldcontrol.shear.ENTITY`
 
+# Commands
+World Control provides only three commands currently.\
+## About
+Some Information about the plugin.
+
+## Reload
+Reload the config from disk.
+
+Permission:\
+`worldcontrol.command.reload
+
+## Verbose
+Verbose logging for permission checks.
+
+Permission:\
+`worldcontrol.command.verbose
+
 # Permission List
 This is a general list of permissions. If you want to have the meaning of it look in the upper section.
 
