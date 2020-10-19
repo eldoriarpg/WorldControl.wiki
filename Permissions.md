@@ -1,3 +1,35 @@
+<!--ToC-->
+* [General Permission Syntax](#general-permission-syntax)
+* [Permission Groups](#permission-groups)
+* [Modules](#modules)
+  * [Bed Listener](#bed-listener)
+  * [Join Listener](#join-listener)
+  * [Bucket Listener](#bucket-listener)
+  * [Craft Listener](#craft-listener)
+  * [Enchant Listener](#enchant-listener)
+  * [Drop Listener](#drop-listener)
+  * [Pickup Listener](#pickup-listener)
+  * [Interact Listener](#interact-listener)
+  * [Entity Interact Listener](#entity-interact-listener)
+  * [Throw Listener](#throw-listener)
+  * [Use Listener](#use-listener)
+  * [Place Listener](#place-listener)
+  * [Break Listener](#break-listener)
+  * [Breed Listener](#breed-listener)
+  * [Damage Take By Entity Listener](#damage-take-by-entity-listener)
+  * [Damage Deal By Entity Listener](#damage-deal-by-entity-listener)
+  * [Damage Take Listener](#damage-take-listener)
+  * [Ride Listener](#ride-listener)
+  * [Tame Listener](#tame-listener)
+  * [Target Listener](#target-listener)
+  * [Hunger Listener](#hunger-listener)
+  * [Smelt listener](#smelt-listener)
+  * [Consume Listener](#consume-listener)
+  * [Fish Listener](#fish-listener)
+  * [Shear Listener](#shear-listener)
+ 
+<!--/ToC-->
+
 All permissions of World Control are located in the namespace `worldcontrol`. The namespace can be changed in the [config](Configuration).\
 This site will always refer to the namespace `worldcontrol`
 
