@@ -220,3 +220,37 @@ Checks if a player can shear an entity.
 
 Permission:\
 `worldcontrol.shear.ENTITY`
+
+# Permission List
+This is a general list of permissions. If you want to have the meaning of it look in the upper section.
+
+- `worldcontrol.enterbed`
+- `worldcontrol.join`
+- `worldcontrol.bucket.fill.MAT|ENTITY`
+- `worldcontrol.bucket.empty.MAT|ENTITY`
+- `worldcontrol.craft.MAT`
+- `worldcontrol.enchant.MAT`
+- `worldcontrol.drop.MAT`
+- `worldcontrol.creativedrop.MAT`
+- `worldcontrol.pickup.MAT`
+- `worldcontrol.interact.MAT`
+- `worldcontrol.interact.ENTITY`
+- `worldcontrol.throw.MAT`
+- `worldcontrol.throw.potion.splash.POTION`
+- `worldcontrol.throw.potion.lingering.POTION`
+- `worldcontrol.use.MAT`
+- `worldcontrol.place.MAT`
+- `worldcontrol.break.MAT`
+- `worldcontrol.breakandreceive.MAT`
+- `worldcontrol.breed.ENTITY`
+- `worldcontrol.takeDamage.ENTITY|MAT`
+- `worldcontrol.damageDeal.ENTITY`
+- `worldcontrol.receivedamage.CAUSE`
+- `worldcontrol.ride.ENTITY`
+- `worldcontrol.tame.ENTITY`
+- `worldcontrol.target.ENTITY`
+- `worldcontrol.receivehunger`
+- `worldcontrol.smelt.MAT`
+- `worldcontrol.consume.MAT`
+- `worldcontrol.fish.MAT`
+- `worldcontrol.shear.ENTITY`
