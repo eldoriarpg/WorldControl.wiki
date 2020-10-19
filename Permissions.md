@@ -79,6 +79,8 @@ Checks if a player can join.\
 Will kick the player again of the player doesn't have the permission.\
 Will suppress join and leave message.
 
+**Enabling this without having the permission can lock you out of your server!**
+
 Permission:\
 `worldcontrol.join`
 
