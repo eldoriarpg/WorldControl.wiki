@@ -1,3 +1,12 @@
+<!--ToC-->
+* [Config](#config)
+  * [General](#general)
+  * [Modules](#modules)
+  * [Drop Replacements](#drop-replacements)
+  * [Permission groups](#permission-groups)
+* [Example config](#example-config)
+ 
+<!--/ToC-->
 Welcome to the configuration of World Control.
 
 # Config
