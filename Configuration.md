@@ -24,6 +24,11 @@ Valid values: `en_US`, `de_DE`, `any own language file`\
 This will change the language of the plugin. If you want you, can create your own language file in the messages directory.\
 Please use a valid language code consisting of two characters `xx` or four `xx_xx`. If your language file misses some keys the plugin will use the fallback language `en_US`
 
+**permissionSpace** `default: worldcontrol`\
+This is the permission space for the world control action permissions.\
+This can be used for basic backwards compatibility with modifyworld. However this will not replace a proper check of your permissions. World Control has a lot of different permissions.\
+This will not change the permissions required for commands.
+
 ## Modules
 This section is the core of World Control.\
 Each module can be found here. They will be filled by default.\
@@ -92,6 +97,7 @@ general:
   ==: ewcGeneral
   debug: false
   language: en_US
+  permissionSpace: worldcontrol
 modules:
   ==: ewcModules
   moduleSettings:
