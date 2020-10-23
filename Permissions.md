@@ -242,7 +242,7 @@ Permission:\
 ## Verbose
 Verbose logging for permission checks.
 
-Parameter: `wc verbode [on|off] [player]`
+Parameter: `wc verbose [on|off] [player]`
 
 Permission:\
 `worldcontrol.command.verbose`
