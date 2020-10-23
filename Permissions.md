@@ -237,13 +237,15 @@ Some Information about the plugin.
 Reload the config from disk.
 
 Permission:\
-`worldcontrol.command.reload
+`worldcontrol.command.reload`
 
 ## Verbose
 Verbose logging for permission checks.
 
+Parameter: `wc verbode [on|off] [player]`
+
 Permission:\
-`worldcontrol.command.verbose
+`worldcontrol.command.verbose`
 
 # Permission List
 This is a general list of permissions. If you want to have the meaning of it look in the upper section.
