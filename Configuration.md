@@ -31,7 +31,7 @@ This will not change the permissions required for commands.
 
 ## Modules
 This section is the core of World Control.\
-Each module can be found here. They will be filled by default.\
+Each module can be found here. They will be filled by default.
 
 **clazz**\
 The name of the module\
