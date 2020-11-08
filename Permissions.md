@@ -211,7 +211,7 @@ Permission:\
 `worldcontrol.smelt.MAT`
 
 ## Consume Listener
-Checks if a player can consume an item.\
+Checks if a player can consume an item.
 
 Permission:\
 `worldcontrol.consume.MAT`
@@ -230,6 +230,8 @@ Permission:\
 
 # Commands
 World Control provides only three commands currently.\
+These command permissions are all and always located in the `worldcontrol` permission space.
+
 ## About
 Some Information about the plugin.
 
